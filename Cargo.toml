@@ -1,0 +1,15 @@
+[package]
+name = "rtcr"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "Apache-2.0"
+description = "Pure-Rust sans-I/O WebRTC protocol library"
+repository = "https://github.com/ml-rust/rtcr"
+
+[features]
+default = []
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"

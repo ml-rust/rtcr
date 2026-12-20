@@ -1,0 +1,5 @@
+[build]
+target-dir = "/mnt/target-shared/rtcr"
+
+[env]
+TMPDIR = "/mnt/tmp"
